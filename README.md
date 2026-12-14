@@ -17,3 +17,4 @@ End-to-End Jenkins CI/CD Automation Project.
 
 ## Project Goal
 Automate application build, testing, deployment, and monitoring using DevOps tools.
+Testing automatic Jenkins trigger
